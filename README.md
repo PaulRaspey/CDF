@@ -1,3 +1,5 @@
+Consolidated into github.com/PaulRaspey/uahp. Archived for history; tags remain browsable.
+
 # CDF: Cognitive Defense Firewall v1.1
 
 **Runtime integrity layer for autonomous agent swarms.**
